@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "719409604921",
+    "project_id": "quran-b15db",
+    "storage_bucket": "quran-b15db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:719409604921:android:5c03712e1334f130eba0e8",
+        "android_client_info": {
+          "package_name": "com.example.quran"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDzMQto-7tKouYIyS3q0oQuafVvE3ToctI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
